@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bachelorettepartay.com/sitemap.xml
