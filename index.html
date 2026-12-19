@@ -2,947 +2,1128 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-<title>Charleston Bachelorette Party Ideas</title>
-
-<meta name="description" content="Discover Charleston bachelorette party ideas, including boat tours, King Street nightlife, comedy, spas, beach days and weekend planning tips.">
-
+<title>Charleston Bachelorette Party Guide: Ideas, Activities &amp; Itinerary</title>
+<meta name="description" content="Swipe through a Charleston bachelorette party day: harbor cruises, Folly Beach, King Street bars, improv comedy, spa time, private shows and planning guides.">
 <meta name="robots" content="index, follow">
-
 <link rel="canonical" href="https://bachelorettepartay.com/">
+<meta name="theme-color" content="#2a0d12">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Charleston Bachelorette Party Ideas & Activities">
-<meta property="og:description" content="Fun things to do for a Charleston bachelorette weekend, from boat tours and nightlife to creative group activities.">
+<meta property="og:title" content="Charleston Bachelorette Party Guide">
+<meta property="og:description" content="Swipe through a full Charleston bachelorette day, from the harbor to King Street after dark.">
 <meta property="og:url" content="https://bachelorettepartay.com/">
 
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --brand-primary:#ff477e;
-  --brand-dark:#1a1a2e;
-  --brand-accent:#c9184a;
-  --brand-soft:#fff0f3;
-  --brand-gold:#e9c46a;
+:root{
+  --wine:#2a0d12;
+  --wine-2:#3d141b;
+  --rose:#f2b8c6;
+  --bone:#efe6dc;
+  --moss:#8a9a7b;
+  --gold:#c9a24a;
+  --side:290px;
+  --gothic:'UnifrakturMaguntia','Old English Text MT',serif;
 }
-
-html, body {
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--wine);color:var(--bone);
+  font-family:'Archivo',system-ui,sans-serif;font-size:1rem;line-height:1.6;
   overflow-x:hidden;
 }
+a{color:var(--rose);text-underline-offset:3px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.gothic{font-family:var(--gothic);font-weight:400;letter-spacing:.01em;line-height:1}
 
-body {
-  font-family:'DM Sans',sans-serif;
-  color:#292929;
-  font-weight:400;
+/* ---------- SIDEBAR (desktop) ---------- */
+.side{
+  position:fixed;inset:0 auto 0 0;width:var(--side);z-index:20;
+  padding:28px 24px;overflow-y:auto;
+  border-right:1px solid rgba(239,230,220,.12);background:var(--wine);
+}
+.side .brand{font-family:var(--gothic);font-size:2.1rem;color:var(--bone);text-decoration:none;display:block;line-height:1}
+.side .brand-sub{font-size:.85rem;color:var(--moss);margin:6px 0 26px}
+.side h2{font-family:var(--gothic);font-size:1.35rem;color:var(--rose);margin:22px 0 6px;font-weight:400}
+.side ul{list-style:none;padding:0;margin:0}
+.side li a{display:block;padding:6px 0;color:var(--bone);text-decoration:none;font-size:.93rem}
+.side li a:hover{color:var(--rose)}
+.btn-show{
+  display:inline-block;background:var(--rose);color:var(--wine);font-weight:700;
+  border-radius:999px;padding:.7rem 1.3rem;text-decoration:none;border:0
+}
+.btn-show:hover{background:var(--bone);color:var(--wine)}
+
+/* ---------- TOP TABS ---------- */
+.tabs{
+  position:fixed;top:0;left:var(--side);right:0;z-index:15;
+  display:flex;justify-content:center;gap:22px;padding:16px 12px 30px;
+  background:linear-gradient(rgba(42,13,18,.85),rgba(42,13,18,0));
+  pointer-events:none;
+}
+.tabs a{
+  pointer-events:auto;color:rgba(239,230,220,.6);text-decoration:none;
+  font-weight:600;font-size:.95rem;padding-bottom:4px;border-bottom:2px solid transparent
+}
+.tabs a.on{color:var(--bone);border-color:var(--bone)}
+
+/* ---------- FEED ---------- */
+.feed{margin-left:var(--side)}
+.screen{
+  height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;
+  display:flex;align-items:center;justify-content:center;padding:16px 0;
+}
+.frame{
+  position:relative;overflow:hidden;border-radius:22px;
+  height:calc(100svh - 32px);width:min(92vw,calc((100svh - 32px) * 9 / 16));
+  background:var(--wine-2);box-shadow:0 30px 80px rgba(0,0,0,.45);
+}
+.frame > img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(42,13,18,.25) 0%,rgba(42,13,18,0) 30%,rgba(42,13,18,.55) 58%,rgba(42,13,18,.96) 100%);
+}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 84px 28px 22px}
+.cap h2,.cap h1{font-family:var(--gothic);font-weight:400;color:var(--bone);margin:0 0 10px;line-height:1}
+.cap h2{font-size:clamp(2.1rem,4.6vh,2.9rem)}
+.cap p{font-size:.95rem;margin:0 0 12px;color:rgba(239,230,220,.92);max-width:42ch}
+.time{
+  display:inline-block;font-weight:700;font-size:.82rem;color:var(--wine);
+  background:var(--gold);border-radius:6px;padding:2px 8px;margin-bottom:10px
+}
+.visit{font-weight:700;color:var(--rose);text-decoration:none;font-size:.92rem}
+.visit:hover{text-decoration:underline;color:#fff}
+
+/* caption reveal: the one motion moment */
+.cap > *{transition:opacity .5s ease,transform .5s ease}
+.screen:not(.live) .cap > *{opacity:0;transform:translateY(14px)}
+.screen.live .cap > *:nth-child(2){transition-delay:.06s}
+.screen.live .cap > *:nth-child(3){transition-delay:.12s}
+.screen.live .cap > *:nth-child(4){transition-delay:.18s}
+@media (prefers-reduced-motion:reduce){
+  .cap > *{transition:none}
+  .screen:not(.live) .cap > *{opacity:1;transform:none}
 }
 
-h1,h2,h3 {
-  font-family:'Playfair Display',serif;
+/* right rail */
+.rail{
+  position:absolute;right:12px;bottom:34px;z-index:3;
+  display:flex;flex-direction:column;align-items:center;gap:18px
 }
-
-a {
-  color:var(--brand-accent);
+.rail a,.rail button{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  color:var(--bone);text-decoration:none;background:none;border:0;padding:0;
+  font:600 .72rem 'Archivo',sans-serif;cursor:pointer
 }
-
-a:hover {
-  color:#a5103b;
+.rail .ico{
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(42,13,18,.55);border:1px solid rgba(239,230,220,.25);
+  backdrop-filter:blur(6px)
 }
+.rail a:hover .ico,.rail button:hover .ico{background:var(--rose);color:var(--wine)}
+.rail svg{width:22px;height:22px}
+.rail .avatar .ico{background:var(--rose);color:var(--wine);font-family:var(--gothic);font-size:1.5rem;border:2px solid var(--bone)}
 
-.navbar {
-  background:var(--brand-dark);
+/* intro screen */
+.intro .frame{background:
+  radial-gradient(120% 70% at 50% 0%,#5a1d27 0%,var(--wine-2) 55%,var(--wine) 100%)}
+.intro .frame::after{display:none}
+.intro .inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:34px 28px}
+.intro h1{font-family:var(--gothic);font-weight:400;font-size:clamp(3.2rem,8.6vh,5.2rem);line-height:.95;margin:0 0 20px;color:var(--bone)}
+.intro .lead{font-size:1.02rem;color:rgba(239,230,220,.88);max-width:34ch;margin-bottom:26px}
+.swipe{
+  position:absolute;bottom:26px;left:0;right:0;text-align:center;
+  font-size:.85rem;color:var(--moss)
 }
+.swipe svg{display:block;margin:0 auto 4px;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.swipe svg{animation:none}}
 
-.navbar-brand {
-  font-weight:600;
+/* sale hook screen */
+.hook .frame::after{background:linear-gradient(180deg,rgba(42,13,18,.1) 0%,rgba(42,13,18,.7) 45%,rgba(42,13,18,.98) 100%)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.pills a{
+  font-size:.8rem;font-weight:600;color:var(--bone);text-decoration:none;
+  border:1px solid rgba(239,230,220,.4);border-radius:999px;padding:4px 11px
 }
+.pills a:hover{background:var(--bone);color:var(--wine)}
 
-.hero {
-  background:
-    linear-gradient(rgba(0,0,0,.67),rgba(0,0,0,.67)),
-    url('https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=1400')
-    center/cover no-repeat;
-  color:white;
-  padding:115px 0;
+/* ---------- GUIDES (normal scroll end) ---------- */
+.guides{
+  scroll-snap-align:start;min-height:100svh;
+  padding:90px 0 0;background:var(--wine);
 }
+.guides .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+.guides h2.big{font-family:var(--gothic);font-weight:400;font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:12px}
+.guides .intro-copy{max-width:62ch;color:rgba(239,230,220,.85);margin-bottom:34px}
+.g-col h3{font-family:var(--gothic);font-weight:400;font-size:1.6rem;color:var(--rose);margin-bottom:8px}
+.g-col ul{list-style:none;padding:0;margin:0}
+.g-col li{border-top:1px solid rgba(239,230,220,.14)}
+.g-col li a{display:block;padding:11px 0;color:var(--bone);text-decoration:none;font-weight:600}
+.g-col li a small{display:block;font-weight:400;color:var(--moss);font-size:.85rem}
+.g-col li a:hover{color:var(--rose)}
+footer{margin-top:70px;padding:34px 24px;border-top:1px solid rgba(239,230,220,.14);font-size:.88rem;color:var(--moss)}
+footer a{color:var(--bone);text-decoration:none;margin-right:16px}
+footer .brand{font-family:var(--gothic);font-size:1.6rem;color:var(--bone)}
 
-.hero h1 {
-  font-size:clamp(2.2rem,6vw,4rem);
-  font-weight:900;
-  line-height:1.2;
+/* ---------- MOBILE ---------- */
+@media (max-width:991px){
+  :root{--side:0px}
+  .side{display:none}
+  .screen{padding:0}
+  .frame{width:100vw;height:100vh;height:100svh;border-radius:0;box-shadow:none}
+  .tabs{gap:16px;padding-top:max(14px,env(safe-area-inset-top))}
+  .tabs a{font-size:.88rem}
+  .cap{padding-bottom:max(28px,env(safe-area-inset-bottom))}
 }
-
-.hero p {
-  max-width:680px;
-  margin-left:auto;
-  margin-right:auto;
-}
-
-.hero-label {
-  display:inline-block;
-  background:rgba(255,255,255,.15);
-  border:1px solid rgba(255,255,255,.25);
-  padding:7px 16px;
-  border-radius:25px;
-  margin-bottom:20px;
-  font-size:.85rem;
-}
-
-.section-title {
-  font-size:clamp(1.7rem,3.5vw,2.4rem);
-  font-weight:700;
-  text-align:center;
-  margin-bottom:15px;
-}
-
-.title-rule {
-  width:50px;
-  height:3px;
-  background:var(--brand-primary);
-  margin:12px auto 32px;
-}
-
-.intro-text {
-  max-width:900px;
-  margin:0 auto 38px;
-  font-size:1.04rem;
-  line-height:1.8;
-  color:#444;
-}
-
-.intro-text p {
-  margin-bottom:1rem;
-}
-
-.activity-card {
-  border:1px solid #e9ecef;
-  border-radius:12px;
-  overflow:hidden;
-  box-shadow:0 3px 12px rgba(0,0,0,.07);
-  transition:transform .2s,box-shadow .2s;
-}
-
-.activity-card:hover {
-  transform:translateY(-3px);
-  box-shadow:0 8px 24px rgba(0,0,0,.1);
-}
-
-.activity-card img {
-  width:100%;
-  aspect-ratio:16 / 10;
-  height:205px;
-  object-fit:cover;
-  background:var(--brand-soft);
-}
-
-.activity-card h3 {
-  color:var(--brand-accent);
-  font-size:1.25rem;
-  font-weight:700;
-}
-
-.activity-card p {
-  font-size:.95rem;
-  line-height:1.65;
-  color:#555;
-}
-
-.btn-brand {
-  background:var(--brand-primary);
-  border:1px solid var(--brand-primary);
-  color:white;
-  font-weight:600;
-}
-
-.btn-brand:hover {
-  background:var(--brand-accent);
-  border-color:var(--brand-accent);
-  color:white;
-}
-
-.guide-section {
-  background:var(--brand-soft);
-}
-
-.guide-card {
-  background:white;
-  border:1px solid #f0e4e8;
-  border-radius:12px;
-  box-shadow:0 3px 12px rgba(0,0,0,.05);
-  height:100%;
-}
-
-.guide-card h3 {
-  font-size:1.3rem;
-  color:var(--brand-accent);
-}
-
-.guide-card p {
-  font-size:.95rem;
-  color:#555;
-  line-height:1.65;
-}
-
-.feature-section {
-  background:var(--brand-dark);
-  color:white;
-}
-
-.feature-box {
-  border:1px solid rgba(255,255,255,.2);
-  border-radius:12px;
-  padding:25px;
-}
-
-.feature-box img {
-  max-width:100%;
-  height:auto;
-  border-radius:8px;
-}
-
-.feature-box p {
-  color:#e8e8ee;
-  line-height:1.75;
-}
-
-footer {
-  background:var(--brand-dark);
-  color:#ddd;
-}
-
-footer a {
-  color:var(--brand-gold);
-}
-
-@media(max-width:576px) {
-  .hero {
-    padding:75px 0;
-  }
-
-  .activity-card img {
-    height:190px;
-  }
-
-  .feature-box {
-    padding:18px;
-  }
-}
+@media (max-width:380px){.tabs a.opt{display:none}}
 </style>
 
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"WebPage",
-  "name":"Charleston Bachelorette Party Ideas",
-  "description":"Charleston bachelorette party ideas, nightlife and weekend planning guides.",
+  "name":"Charleston Bachelorette Party Guide",
+  "description":"Charleston bachelorette party ideas, activities, itinerary and planning guides.",
   "url":"https://bachelorettepartay.com/",
-  "isPartOf":{
-    "@type":"WebSite",
-    "name":"Bachelorette Partay",
-    "url":"https://bachelorettepartay.com/"
-  }
+  "isPartOf":{"@type":"WebSite","name":"Bachelorette Partay","url":"https://bachelorettepartay.com/"}
 }
 </script>
-
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
+<!-- ============ SIDEBAR: every internal link, always visible on desktop ============ -->
+<aside class="side" aria-label="Charleston bachelorette guides">
+  <a class="brand" href="index.html">Bachelorette Partay</a>
+  <p class="brand-sub">Charleston, South Carolina</p>
 
-<nav class="navbar navbar-expand-lg navbar-dark">
-  <div class="container">
+  <a class="btn-show" href="male-entertainer/index.html">Book a private show</a>
 
-    <a class="navbar-brand fw-bold" href="index.html">
-      Bachelorette Partay
-    </a>
+  <h2>Plan the weekend</h2>
+  <ul>
+    <li><a href="charleston/charleston-bachelorette-itinerary.html">Weekend itinerary</a></li>
+    <li><a href="charleston/charleston-bachelorette-party-cost.html">What it costs</a></li>
+    <li><a href="charleston/large-bachelorette-party-charleston.html">Large groups</a></li>
+    <li><a href="charleston/where-to-stay.html">Where to stay</a></li>
+    <li><a href="charleston/free-parking-downtown-charleston.html">Free parking downtown</a></li>
+  </ul>
 
-    <button class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#mainNav"
-      aria-controls="mainNav"
-      aria-expanded="false"
-      aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+  <h2>The night out</h2>
+  <ul>
+    <li><a href="charleston-pub-crawls-self-guided.html">Self-guided pub crawls</a></li>
+    <li><a href="king-street-bachelorette.html">King Street bachelorette</a></li>
+    <li><a href="charleston/bachelorette-dinner-charleston-sc.html">Group dinner spots</a></li>
+    <li><a href="charleston/charleston-bachelorette-party-themes.html">Party themes</a></li>
+  </ul>
 
-    <div class="collapse navbar-collapse" id="mainNav">
+  <h2>Beach towns</h2>
+  <ul>
+    <li><a href="charleston/isle-of-palms-bachelorette-party.html">Isle of Palms</a></li>
+    <li><a href="bach/folly-beach-bachelorette-party.html">Folly Beach</a></li>
+    <li><a href="bach/folly-beach-bachelorette-activity.html">Folly Beach activities</a></li>
+  </ul>
 
-      <ul class="navbar-nav ms-auto">
+  <h2>Private shows by area</h2>
+  <ul>
+    <li><a href="bach/mid-day-bach-activity.html">Downtown Charleston</a></li>
+    <li><a href="bach/iop-bachelorette-midday.html">Isle of Palms</a></li>
+    <li><a href="bach/folly-beach-bachelorette-midday.html">Folly Beach</a></li>
+    <li><a href="bach/mount-pleasant-sc-bachelorette-midday.html">Mount Pleasant</a></li>
+    <li><a href="bach/summerville-bachelorette-activity.html">Summerville</a></li>
+    <li><a href="bach/index.html">All areas</a></li>
+  </ul>
+</aside>
 
-        <li class="nav-item">
-          <a class="nav-link active" href="index.html" aria-current="page">
-            Home
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="charleston/where-to-stay.html">
-            Where to Stay
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="charleston/free-parking-downtown-charleston.html">
-            Free Parking
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="charleston-pub-crawls-self-guided.html">
-            Pub Crawls
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="about.html">
-            About
-          </a>
-        </li>
-
-      </ul>
-
-    </div>
-  </div>
+<!-- ============ TOP TABS ============ -->
+<nav class="tabs" aria-label="Jump to part of the day">
+  <a href="#s-boat" data-tab="morning">Morning</a>
+  <a href="#s-show" data-tab="midday">Midday</a>
+  <a href="#s-folly" data-tab="afternoon" class="opt">Afternoon</a>
+  <a href="#s-vendue" data-tab="night">Night</a>
+  <a href="#guides" data-tab="guides">Guides</a>
 </nav>
 
-<!-- HERO -->
+<main class="feed">
 
-<header class="hero text-center">
-
-  <div class="container">
-
-    <span class="hero-label">
-      Charleston, South Carolina
-    </span>
-
-    <h1>
-      Charleston Bachelorette Party Ideas
-    </h1>
-
-    <p class="lead mt-3">
-      Your local guide to choosing the best bachelorette party ideas in Charleston, SC.
-      Use this page to plan the perfect list of things to do near your place of stay.
-    </p>
-
-    <a href="#activities" class="btn btn-brand btn-lg mt-3">
-      Browse Activities
-    </a>
-
-  </div>
-
-</header>
-
-<main>
-
-<!-- ACTIVITIES AND SEO INTRO -->
-
-<section class="py-5" id="activities">
-
-  <div class="container">
-
-    <h2 class="section-title">
-      Bachelorette Party Ideas in Charleston SC
-    </h2>
-
-    <div class="title-rule"></div>
-
-    <div class="intro-text">
-
-      <p>
-        Looking for Charleston bachelorette party ideas
-        that go beyond dinner and drinks? Plan a
-        Charleston bach party with a harbor boat tour,
-        a funny improv show at Theatre 99, a group paint session
-        or a relaxing spa visit. These
-        Charleston bachelorette activities
-        work for different group sizes and help you mix daytime
-        experiences with a fun night out.
+<!-- INTRO -->
+<section class="screen intro" id="top">
+  <div class="frame">
+    <div class="inner">
+      <h1>Charleston Bachelorette Party</h1>
+      <p class="lead">
+        One Saturday in Charleston, one screen at a time. Swipe from a morning on the
+        harbor to a private show at the rental to King Street after dark.
       </p>
-
-      <p>
-        For an easy Charleston bachelorette party itinerary,
-        start with a food tour or Folly Beach day trip,
-        enjoy rooftop cocktails around King Street, then head
-        to dinner and dancing. Whether you're planning a full
-        weekend or one afternoon, the
-        Charleston bachelorette party activities
-        below give you flexible options. Check each business
-        for availability and group bookings before finalizing
-        your plans.
-      </p>
-
+      <div><a class="btn-show" href="#s-boat">Start the day</a></div>
     </div>
-
-    <!-- ACTIVITY CARDS -->
-
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
-
-      <!-- GAME SHOW -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/gameshow.png"
-            alt="Friends competing at The Game Show Battle Rooms on King Street in Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>The Game Show Battle Rooms</h3>
-
-            <p>
-              Compete against your friends in hilarious
-              game-show challenges on King Street.
-            </p>
-
-            <a href="https://charlestongameshow.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- COMEDY -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/theater99.png"
-            alt="Improv comedy stage at Theatre 99 in downtown Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Theatre 99 Comedy</h3>
-
-            <p>
-              Enjoy a local improv comedy show in downtown Charleston.
-            </p>
-
-            <a href="https://theatre99.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- REPUBLIC -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/republic.png"
-            alt="Republic Garden and Lounge nightlife venue on King Street"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Republic Garden &amp; Lounge</h3>
-
-            <p>
-              King Street nightlife, music,
-              cocktails and dancing.
-            </p>
-
-            <a href="https://republicreign.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- UPTOWN SOCIAL -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/uptownsocial.png"
-            alt="Uptown Social rooftop bar on King Street in Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Uptown Social</h3>
-
-            <p>
-              A lively King Street bar with rooftop
-              space and cocktails.
-            </p>
-
-            <a href="https://www.uptownsocialchs.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- PAINT PARTY -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/artpaint.png"
-            alt="Bachelorette group paint party session in Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Paint Party</h3>
-
-            <p>
-              A creative group activity for a relaxed
-              bachelorette afternoon.
-            </p>
-
-            <a href="https://www.instagram.com/artistmandy843/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- BOAT TOURS -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/boattours.png"
-            alt="Private harbor boat tour cruising in Charleston Harbor"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Charleston Boat Tours</h3>
-
-            <p>
-              Enjoy the harbor with private cruises
-              and group boat experiences.
-            </p>
-
-            <a href="https://www.sipandseacharleston.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- SPA -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/spa.png"
-            alt="Relaxing spa treatment at Earthling Day Spa in Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Earthling Day Spa</h3>
-
-            <p>
-              Relax before the party with massages,
-              facials and pampering.
-            </p>
-
-            <a href="https://www.earthlingdayspa.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- FOLLY BEACH -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/folly-beach.png"
-            alt="Oceanfront beach view for a Folly Beach day trip near Charleston"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Folly Beach Day Trip</h3>
-
-            <p>
-              Enjoy a beach day with ocean views,
-              beach bars and local restaurants.
-            </p>
-
-            <a href="https://visitfolly.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- FOOD TOURS -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/foodtour.png"
-            alt="Guided Charleston culinary food tour featuring Lowcountry cuisine"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Charleston Food Tours</h3>
-
-            <p>
-              Explore Charleston restaurants and local
-              cuisine with guided tours.
-            </p>
-
-            <a href="https://www.bulldogtours.com/tours/food"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
-      <!-- ROOFTOP -->
-
-      <div class="col">
-        <article class="card activity-card h-100">
-
-          <img
-            src="images/rooftop.png"
-            alt="Charleston rooftop bar with downtown skyline views and cocktails"
-            loading="lazy"
-            width="400"
-            height="205">
-
-          <div class="card-body d-flex flex-column">
-
-            <h3>Charleston Rooftop Bars</h3>
-
-            <p>
-              Take in downtown views while enjoying
-              cocktails with your group.
-            </p>
-
-            <a href="https://www.thevendue.com/"
-              class="btn btn-brand mt-auto align-self-start"
-              target="_blank" rel="noopener noreferrer">
-              Visit Website
-            </a>
-
-          </div>
-        </article>
-      </div>
-
+    <div class="swipe" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 15l6-6 6 6"/></svg>
+      Swipe up
     </div>
-
   </div>
-
 </section>
 
-<!-- PRIVATE ENTERTAINMENT -->
-
-<section class="feature-section py-5" id="private-entertainment">
-
-  <div class="container">
-
-    <div class="row justify-content-center">
-
-      <div class="col-lg-8">
-
-        <div class="feature-box">
-
-          <h2 class="h3 text-white">
-            Private Bachelorette Entertainment in Charleston
-          </h2>
-
-          <img
-            src="images/partay2.png"
-            class="my-3"
-            alt="Michael At Your Place private Charleston bachelorette entertainment"
-            loading="lazy">
-
-          <p>
-            <a href="https://michaelatyourplace.com/"
-              class="text-warning">
-              Michael At Your Place
-            </a>
-            offers private male entertainment for Charleston
-            bachelorette parties, with shows brought directly
-            to vacation rentals and other suitable private venues.
-          </p>
-
-          <a href="https://michaelatyourplace.com/"
-            class="btn btn-brand">
-            Learn More
-          </a>
-
-        </div>
-
-      </div>
-
+<!-- BOAT -->
+<section class="screen" id="s-boat" data-tab="morning">
+  <div class="frame">
+    <img class="bg" src="images/boattours.png" alt="Bachelorette group on a private harbor boat cruise in Charleston" loading="eager">
+    <div class="cap">
+      <span class="time">10 AM</span>
+      <h2>Harbor Boat Tours</h2>
+      <p>Start on the water. <a href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener">Sip &amp; Sea Charleston</a> runs private cruises past the Battery and Fort Sumter, and you can bring your own mimosas.</p>
+      <a class="visit" href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener">Book a cruise</a>
     </div>
-
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-boat"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
   </div>
-
 </section>
 
-<!-- VISITOR GUIDES -->
+<!-- FOOD -->
+<section class="screen" id="s-food" data-tab="morning">
+  <div class="frame">
+    <img class="bg" src="images/foodtour.png" alt="Guided Charleston food tour featuring Lowcountry cuisine" loading="lazy">
+    <div class="cap">
+      <span class="time">11 AM</span>
+      <h2>Food Tours</h2>
+      <p>Or eat your way through downtown. <a href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener">Bulldog Tours</a> walks the group through shrimp and grits, biscuits and Lowcountry staples.</p>
+      <a class="visit" href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener">See food tours</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-food"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
 
-<section class="guide-section py-5" id="visitor-guides">
+<!-- MAIN SALE HOOK -->
+<section class="screen hook" id="s-show" data-tab="midday">
+  <div class="frame">
+    <img class="bg" src="images/partay2.png" alt="Michael At Your Place private bachelorette entertainment in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">1 PM</span>
+      <h2>A Private Show at Your Rental</h2>
+      <p><a href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Michael At Your Place</a> brings private male entertainment to your vacation rental. No cover charge, no ride across town, and the bride is still fresh. Midday shows run in:</p>
+      <div class="pills">
+        <a href="bach/mid-day-bach-activity.html">Downtown</a>
+        <a href="bach/iop-bachelorette-midday.html">Isle of Palms</a>
+        <a href="bach/folly-beach-bachelorette-midday.html">Folly Beach</a>
+        <a href="bach/mount-pleasant-sc-bachelorette-midday.html">Mount Pleasant</a>
+        <a href="bach/summerville-bachelorette-activity.html">Summerville</a>
+      </div>
+      <a class="btn-show" href="male-entertainer/index.html">See show details and booking</a>
+    </div>
+  </div>
+</section>
 
-  <div class="container">
+<!-- FOLLY -->
+<section class="screen" id="s-folly" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/folly-beach.png" alt="Oceanfront view for a Folly Beach bachelorette day trip" loading="lazy">
+    <div class="cap">
+      <span class="time">3 PM</span>
+      <h2>Folly Beach</h2>
+      <p>Twenty minutes from downtown: the pier, Center Street bars and casual seafood. <a href="https://visitfolly.com/" target="_blank" rel="noopener">Visit Folly</a> lists parking and beach rules before you go.</p>
+      <a class="visit" href="bach/folly-beach-bachelorette-party.html">Read the Folly Beach guide</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://visitfolly.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-folly"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
 
-    <h2 class="section-title">
-      Charleston Bachelorette Planning &amp; Visitor Guides
-    </h2>
+<!-- SPA -->
+<section class="screen" id="s-spa" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/spa.png" alt="Spa treatment at Earthling Day Spa in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">3 PM</span>
+      <h2>Spa Time</h2>
+      <p>Skip the sand and book massages and facials at <a href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener">Earthling Day Spa</a>, a good reset for anyone recovering from Friday night.</p>
+      <a class="visit" href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener">Book the spa</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-spa"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
 
-    <div class="title-rule"></div>
+<!-- PAINT -->
+<section class="screen" id="s-paint" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/artpaint.png" alt="Bachelorette group paint party at a Charleston rental" loading="lazy">
+    <div class="cap">
+      <span class="time">4 PM</span>
+      <h2>Paint Party</h2>
+      <p>Bring a host to the house for a relaxed group painting session with <a href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener">Artist Mandy</a>. Easy for mixed groups and moms.</p>
+      <a class="visit" href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener">See her work</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-paint"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
 
-    <p class="text-center mx-auto mb-4"
-       style="max-width:750px;">
-      Planning a Charleston bachelorette weekend?
-      Explore guides covering accommodations, restaurants,
-      party themes, parking and downtown nightlife.
+<!-- ROOFTOP -->
+<section class="screen" id="s-vendue" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/rooftop.png" alt="Charleston rooftop bar with harbor views at sunset" loading="lazy">
+    <div class="cap">
+      <span class="time">6 PM</span>
+      <h2>Rooftop at Sunset</h2>
+      <p>Catch sunset at <a href="https://www.thevendue.com/" target="_blank" rel="noopener">The Vendue</a> before dinner. Our <a href="charleston/bachelorette-dinner-charleston-sc.html">group dinner guide</a> lists restaurants that seat 10 or more.</p>
+      <a class="visit" href="charleston/charleston-bachelorette-party-themes.html">Pick a party theme for photos</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.thevendue.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-vendue"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- THEATRE 99 -->
+<section class="screen" id="s-comedy" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/theater99.png" alt="Improv comedy stage at Theatre 99 in downtown Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">8 PM</span>
+      <h2>Improv Comedy</h2>
+      <p>An hour of local improv at <a href="https://theatre99.com/" target="_blank" rel="noopener">Theatre 99</a> on Meeting Street, then you are steps from King Street.</p>
+      <a class="visit" href="https://theatre99.com/" target="_blank" rel="noopener">See showtimes</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://theatre99.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-comedy"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- GAME SHOW -->
+<section class="screen" id="s-game" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/gameshow.png" alt="Friends competing at The Game Show Battle Rooms on King Street" loading="lazy">
+    <div class="cap">
+      <span class="time">9 PM</span>
+      <h2>Game Show Battle Rooms</h2>
+      <p>Split the group into teams at <a href="https://charlestongameshow.com/" target="_blank" rel="noopener">The Game Show Battle Rooms</a> on King Street. Loser buys the next round.</p>
+      <a class="visit" href="https://charlestongameshow.com/" target="_blank" rel="noopener">Book a room</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://charlestongameshow.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-game"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- KING STREET BARS -->
+<section class="screen" id="s-king" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/uptownsocial.png" alt="Uptown Social rooftop bar on King Street in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">10 PM</span>
+      <h2>King Street After Dark</h2>
+      <p>Work up King Street through <a href="https://www.uptownsocialchs.com/" target="_blank" rel="noopener">Uptown Social</a> and its rooftop deck. The <a href="charleston-pub-crawls-self-guided.html">self-guided pub crawl routes</a> map the order bar by bar.</p>
+      <a class="visit" href="king-street-bachelorette.html">Read the King Street guide</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.uptownsocialchs.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-king"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- REPUBLIC -->
+<section class="screen" id="s-republic" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/republic.png" alt="Republic Garden and Lounge nightlife on King Street" loading="lazy">
+    <div class="cap">
+      <span class="time">Midnight</span>
+      <h2>Close Out the Night</h2>
+      <p>DJs, bottle service and dancing at <a href="https://republicreign.com/" target="_blank" rel="noopener">Republic Garden &amp; Lounge</a>. Want the party back at the house instead? Book an <a href="male-entertainer/index.html">evening private show</a>.</p>
+      <a class="visit" href="https://republicreign.com/" target="_blank" rel="noopener">Reserve a table</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://republicreign.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-republic"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES + FOOTER -->
+<section class="guides" id="guides" data-tab="guides">
+  <div class="wrap">
+    <h2 class="big">Plan the Rest of the Weekend</h2>
+    <p class="intro-copy">
+      The full Friday-to-Sunday version is in the
+      <a href="charleston/charleston-bachelorette-itinerary.html">Charleston bachelorette itinerary</a>.
+      These guides cover the budget, the house and the beach towns.
     </p>
 
-    <div class="row g-4 justify-content-center">
-
-      <!-- WHERE TO STAY -->
-
-      <div class="col-md-6">
-
-        <article class="card guide-card">
-
-          <div class="card-body p-4 d-flex flex-column">
-
-            <h3>Where to Stay in Downtown Charleston</h3>
-
-            <p>
-              Learn which neighborhoods are best for a
-              bachelorette group, plus Airbnb rentals
-              and downtown hotel options.
-            </p>
-
-            <a href="charleston/where-to-stay.html"
-              class="btn btn-brand mt-auto align-self-start">
-              Read the Guide
-            </a>
-
-          </div>
-
-        </article>
-
+    <div class="row g-5">
+      <div class="col-md-4 g-col">
+        <h3>Plan the weekend</h3>
+        <ul>
+          <li><a href="charleston/charleston-bachelorette-itinerary.html">Weekend itinerary<small>Friday to Sunday, stop by stop</small></a></li>
+          <li><a href="charleston/charleston-bachelorette-party-cost.html">What it costs<small>Per-person budget breakdown</small></a></li>
+          <li><a href="charleston/large-bachelorette-party-charleston.html">Large groups<small>Planning for 12 or more</small></a></li>
+          <li><a href="charleston/where-to-stay.html">Where to stay<small>Neighborhoods, rentals and hotels</small></a></li>
+          <li><a href="charleston/free-parking-downtown-charleston.html">Free parking downtown<small>Times, lots and restrictions</small></a></li>
+        </ul>
       </div>
-
-      <!-- FREE PARKING -->
-
-      <div class="col-md-6">
-
-        <article class="card guide-card">
-
-          <div class="card-body p-4 d-flex flex-column">
-
-            <h3>Free Parking in Downtown Charleston</h3>
-
-            <p>
-              Find out when downtown street parking is free,
-              where city lots are located and what
-              restrictions apply.
-            </p>
-
-            <a href="charleston/free-parking-downtown-charleston.html"
-              class="btn btn-brand mt-auto align-self-start">
-              Read the Guide
-            </a>
-
-          </div>
-
-        </article>
-
+      <div class="col-md-4 g-col">
+        <h3>The night out</h3>
+        <ul>
+          <li><a href="charleston-pub-crawls-self-guided.html">Self-guided pub crawls<small>Routes along King Street</small></a></li>
+          <li><a href="king-street-bachelorette.html">King Street bachelorette<small>Bars, shops and late spots</small></a></li>
+          <li><a href="charleston/bachelorette-dinner-charleston-sc.html">Group dinner spots<small>Restaurants that seat a crowd</small></a></li>
+          <li><a href="charleston/charleston-bachelorette-party-themes.html">Party themes<small>Coastal cowgirl, disco, nautical</small></a></li>
+        </ul>
       </div>
-
-      <!-- PUB CRAWLS -->
-
-      <div class="col-md-6">
-
-        <article class="card guide-card">
-
-          <div class="card-body p-4 d-flex flex-column">
-
-            <h3>Self-Guided Charleston Pub Crawls</h3>
-
-            <p>
-              Plan a fun evening exploring downtown
-              Charleston bars.
-            </p>
-
-            <a href="charleston-pub-crawls-self-guided.html"
-              class="btn btn-brand mt-auto align-self-start">
-              Read the Guide
-            </a>
-
-          </div>
-
-        </article>
-
+      <div class="col-md-4 g-col">
+        <h3>Beach towns</h3>
+        <ul>
+          <li><a href="charleston/isle-of-palms-bachelorette-party.html">Isle of Palms<small>Beach houses and Front Beach bars</small></a></li>
+          <li><a href="bach/folly-beach-bachelorette-party.html">Folly Beach<small>Center Street and the pier</small></a></li>
+          <li><a href="bach/folly-beach-bachelorette-activity.html">Folly Beach activities<small>Daytime ideas on the island</small></a></li>
+          <li><a href="male-entertainer/index.html">Private show at your rental<small>Any beach town or downtown</small></a></li>
+        </ul>
       </div>
-
-      <!-- DINNER RESTAURANTS -->
-
-      <div class="col-md-6">
-
-        <article class="card guide-card">
-
-          <div class="card-body p-4 d-flex flex-column">
-
-            <h3>Best Bachelorette Party Dinner Restaurants</h3>
-
-            <p>
-              Discover Charleston bachelorette dinner spots,
-              including Vern's, Chubby Fish, Indaco,
-              Sorelle and other downtown restaurants.
-            </p>
-
-            <a href="charleston/best-bachelorette-party-dinner-charleston.html"
-              class="btn btn-brand mt-auto align-self-start">
-              Read the Guide
-            </a>
-
-          </div>
-
-        </article>
-
-      </div>
-
-      <!-- BACHELORETTE THEMES -->
-
-      <div class="col-md-6">
-
-        <article class="card guide-card">
-
-          <div class="card-body p-4 d-flex flex-column">
-
-            <h3>Charleston Bachelorette Party Themes</h3>
-
-            <p>
-              Find inspiration for coastal cowgirl,
-              disco cowgirl, beach bride, nautical
-              celebrations and more Charleston party themes.
-            </p>
-
-            <a href="charleston/charleston-bachelorette-party-themes.html"
-              class="btn btn-brand mt-auto align-self-start">
-              Read the Guide
-            </a>
-
-          </div>
-
-        </article>
-
-      </div>
-
     </div>
-
   </div>
 
+  <footer>
+    <div class="wrap" style="max-width:900px;margin:0 auto;">
+      <div class="brand mb-2">Bachelorette Partay</div>
+      <p class="mb-3">An independent local guide to planning a bachelorette party in Charleston, SC.</p>
+      <p class="mb-3">
+        <a href="index.html">Home</a>
+        <a href="male-entertainer/index.html">Private show</a>
+        <a href="about.html">About</a>
+        <a href="privacy-policy.html">Privacy policy</a>
+      </p>
+      <small>&copy; <span id="year"></span> BachelorettePartay.com. All rights reserved.</small>
+    </div>
+  </footer>
 </section>
 
 </main>
 
-<!-- FOOTER -->
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
 
-<footer class="py-4 text-center">
+/* Mark the screen in view: drives the caption reveal and the active tab */
+const tabs = document.querySelectorAll('.tabs a');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('live');
+    const t = e.target.dataset.tab;
+    tabs.forEach(a => a.classList.toggle('on', a.dataset.tab === t));
+  });
+}, { threshold: 0.6 });
+document.querySelectorAll('.screen, .guides').forEach(s => io.observe(s));
 
-  <div class="container">
+/* Share a single screen */
+document.querySelectorAll('.share').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const url = location.origin + location.pathname + '#' + btn.dataset.id;
+    const lbl = btn.querySelector('.lbl');
+    try {
+      if (navigator.share) { await navigator.share({ title: document.title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      lbl.textContent = 'Copied';
+    } catch (err) {
+      lbl.textContent = 'Copy failed';
+    }
+    setTimeout(() => { lbl.textContent = 'Share'; }, 2000);
+  });
+});
+</script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-    <p class="mb-2">
-      BachelorettePartay.com
+<title>Charleston Bachelorette Party Guide: Ideas, Activities &amp; Itinerary</title>
+<meta name="description" content="Swipe through a Charleston bachelorette party day: harbor cruises, Folly Beach, King Street bars, improv comedy, spa time, private shows and planning guides.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bachelorettepartay.com/">
+<meta name="theme-color" content="#2a0d12">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Charleston Bachelorette Party Guide">
+<meta property="og:description" content="Swipe through a full Charleston bachelorette day, from the harbor to King Street after dark.">
+<meta property="og:url" content="https://bachelorettepartay.com/">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --wine:#2a0d12;
+  --wine-2:#3d141b;
+  --rose:#f2b8c6;
+  --bone:#efe6dc;
+  --moss:#8a9a7b;
+  --gold:#c9a24a;
+  --side:290px;
+  --gothic:'UnifrakturMaguntia','Old English Text MT',serif;
+}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--wine);color:var(--bone);
+  font-family:'Archivo',system-ui,sans-serif;font-size:1rem;line-height:1.6;
+  overflow-x:hidden;
+}
+a{color:var(--rose);text-underline-offset:3px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.gothic{font-family:var(--gothic);font-weight:400;letter-spacing:.01em;line-height:1}
+
+/* ---------- SIDEBAR (desktop) ---------- */
+.side{
+  position:fixed;inset:0 auto 0 0;width:var(--side);z-index:20;
+  padding:28px 24px;overflow-y:auto;
+  border-right:1px solid rgba(239,230,220,.12);background:var(--wine);
+}
+.side .brand{font-family:var(--gothic);font-size:2.1rem;color:var(--bone);text-decoration:none;display:block;line-height:1}
+.side .brand-sub{font-size:.85rem;color:var(--moss);margin:6px 0 26px}
+.side h2{font-family:var(--gothic);font-size:1.35rem;color:var(--rose);margin:22px 0 6px;font-weight:400}
+.side ul{list-style:none;padding:0;margin:0}
+.side li a{display:block;padding:6px 0;color:var(--bone);text-decoration:none;font-size:.93rem}
+.side li a:hover{color:var(--rose)}
+.btn-show{
+  display:inline-block;background:var(--rose);color:var(--wine);font-weight:700;
+  border-radius:999px;padding:.7rem 1.3rem;text-decoration:none;border:0
+}
+.btn-show:hover{background:var(--bone);color:var(--wine)}
+
+/* ---------- TOP TABS ---------- */
+.tabs{
+  position:fixed;top:0;left:var(--side);right:0;z-index:15;
+  display:flex;justify-content:center;gap:22px;padding:16px 12px 30px;
+  background:linear-gradient(rgba(42,13,18,.85),rgba(42,13,18,0));
+  pointer-events:none;
+}
+.tabs a{
+  pointer-events:auto;color:rgba(239,230,220,.6);text-decoration:none;
+  font-weight:600;font-size:.95rem;padding-bottom:4px;border-bottom:2px solid transparent
+}
+.tabs a.on{color:var(--bone);border-color:var(--bone)}
+
+/* ---------- FEED ---------- */
+.feed{margin-left:var(--side)}
+.screen{
+  height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;
+  display:flex;align-items:center;justify-content:center;padding:16px 0;
+}
+.frame{
+  position:relative;overflow:hidden;border-radius:22px;
+  height:calc(100svh - 32px);width:min(92vw,calc((100svh - 32px) * 9 / 16));
+  background:var(--wine-2);box-shadow:0 30px 80px rgba(0,0,0,.45);
+}
+.frame > img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(42,13,18,.25) 0%,rgba(42,13,18,0) 30%,rgba(42,13,18,.55) 58%,rgba(42,13,18,.96) 100%);
+}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:22px 84px 28px 22px}
+.cap h2,.cap h1{font-family:var(--gothic);font-weight:400;color:var(--bone);margin:0 0 10px;line-height:1}
+.cap h2{font-size:clamp(2.1rem,4.6vh,2.9rem)}
+.cap p{font-size:.95rem;margin:0 0 12px;color:rgba(239,230,220,.92);max-width:42ch}
+.time{
+  display:inline-block;font-weight:700;font-size:.82rem;color:var(--wine);
+  background:var(--gold);border-radius:6px;padding:2px 8px;margin-bottom:10px
+}
+.visit{font-weight:700;color:var(--rose);text-decoration:none;font-size:.92rem}
+.visit:hover{text-decoration:underline;color:#fff}
+
+/* caption reveal: the one motion moment */
+.cap > *{transition:opacity .5s ease,transform .5s ease}
+.screen:not(.live) .cap > *{opacity:0;transform:translateY(14px)}
+.screen.live .cap > *:nth-child(2){transition-delay:.06s}
+.screen.live .cap > *:nth-child(3){transition-delay:.12s}
+.screen.live .cap > *:nth-child(4){transition-delay:.18s}
+@media (prefers-reduced-motion:reduce){
+  .cap > *{transition:none}
+  .screen:not(.live) .cap > *{opacity:1;transform:none}
+}
+
+/* right rail */
+.rail{
+  position:absolute;right:12px;bottom:34px;z-index:3;
+  display:flex;flex-direction:column;align-items:center;gap:18px
+}
+.rail a,.rail button{
+  display:flex;flex-direction:column;align-items:center;gap:4px;
+  color:var(--bone);text-decoration:none;background:none;border:0;padding:0;
+  font:600 .72rem 'Archivo',sans-serif;cursor:pointer
+}
+.rail .ico{
+  width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(42,13,18,.55);border:1px solid rgba(239,230,220,.25);
+  backdrop-filter:blur(6px)
+}
+.rail a:hover .ico,.rail button:hover .ico{background:var(--rose);color:var(--wine)}
+.rail svg{width:22px;height:22px}
+.rail .avatar .ico{background:var(--rose);color:var(--wine);font-family:var(--gothic);font-size:1.5rem;border:2px solid var(--bone)}
+
+/* intro screen */
+.intro .frame{background:
+  radial-gradient(120% 70% at 50% 0%,#5a1d27 0%,var(--wine-2) 55%,var(--wine) 100%)}
+.intro .frame::after{display:none}
+.intro .inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:34px 28px}
+.intro h1{font-family:var(--gothic);font-weight:400;font-size:clamp(3.2rem,8.6vh,5.2rem);line-height:.95;margin:0 0 20px;color:var(--bone)}
+.intro .lead{font-size:1.02rem;color:rgba(239,230,220,.88);max-width:34ch;margin-bottom:26px}
+.swipe{
+  position:absolute;bottom:26px;left:0;right:0;text-align:center;
+  font-size:.85rem;color:var(--moss)
+}
+.swipe svg{display:block;margin:0 auto 4px;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.swipe svg{animation:none}}
+
+/* sale hook screen */
+.hook .frame::after{background:linear-gradient(180deg,rgba(42,13,18,.1) 0%,rgba(42,13,18,.7) 45%,rgba(42,13,18,.98) 100%)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.pills a{
+  font-size:.8rem;font-weight:600;color:var(--bone);text-decoration:none;
+  border:1px solid rgba(239,230,220,.4);border-radius:999px;padding:4px 11px
+}
+.pills a:hover{background:var(--bone);color:var(--wine)}
+
+/* ---------- GUIDES (normal scroll end) ---------- */
+.guides{
+  scroll-snap-align:start;min-height:100svh;
+  padding:90px 0 0;background:var(--wine);
+}
+.guides .wrap{max-width:900px;margin:0 auto;padding:0 24px}
+.guides h2.big{font-family:var(--gothic);font-weight:400;font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:12px}
+.guides .intro-copy{max-width:62ch;color:rgba(239,230,220,.85);margin-bottom:34px}
+.g-col h3{font-family:var(--gothic);font-weight:400;font-size:1.6rem;color:var(--rose);margin-bottom:8px}
+.g-col ul{list-style:none;padding:0;margin:0}
+.g-col li{border-top:1px solid rgba(239,230,220,.14)}
+.g-col li a{display:block;padding:11px 0;color:var(--bone);text-decoration:none;font-weight:600}
+.g-col li a small{display:block;font-weight:400;color:var(--moss);font-size:.85rem}
+.g-col li a:hover{color:var(--rose)}
+footer{margin-top:70px;padding:34px 24px;border-top:1px solid rgba(239,230,220,.14);font-size:.88rem;color:var(--moss)}
+footer a{color:var(--bone);text-decoration:none;margin-right:16px}
+footer .brand{font-family:var(--gothic);font-size:1.6rem;color:var(--bone)}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:991px){
+  :root{--side:0px}
+  .side{display:none}
+  .screen{padding:0}
+  .frame{width:100vw;height:100vh;height:100svh;border-radius:0;box-shadow:none}
+  .tabs{gap:16px;padding-top:max(14px,env(safe-area-inset-top))}
+  .tabs a{font-size:.88rem}
+  .cap{padding-bottom:max(28px,env(safe-area-inset-bottom))}
+}
+@media (max-width:380px){.tabs a.opt{display:none}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebPage",
+  "name":"Charleston Bachelorette Party Guide",
+  "description":"Charleston bachelorette party ideas, activities, itinerary and planning guides.",
+  "url":"https://bachelorettepartay.com/",
+  "isPartOf":{"@type":"WebSite","name":"Bachelorette Partay","url":"https://bachelorettepartay.com/"}
+}
+</script>
+</head>
+
+<body>
+
+<!-- ============ SIDEBAR: every internal link, always visible on desktop ============ -->
+<aside class="side" aria-label="Charleston bachelorette guides">
+  <a class="brand" href="index.html">Bachelorette Partay</a>
+  <p class="brand-sub">Charleston, South Carolina</p>
+
+  <a class="btn-show" href="male-entertainer/index.html">Book a private show</a>
+
+  <h2>Plan the weekend</h2>
+  <ul>
+    <li><a href="charleston/charleston-bachelorette-itinerary.html">Weekend itinerary</a></li>
+    <li><a href="charleston/charleston-bachelorette-party-cost.html">What it costs</a></li>
+    <li><a href="charleston/large-bachelorette-party-charleston.html">Large groups</a></li>
+    <li><a href="charleston/where-to-stay.html">Where to stay</a></li>
+    <li><a href="charleston/free-parking-downtown-charleston.html">Free parking downtown</a></li>
+  </ul>
+
+  <h2>The night out</h2>
+  <ul>
+    <li><a href="charleston-pub-crawls-self-guided.html">Self-guided pub crawls</a></li>
+    <li><a href="king-street-bachelorette.html">King Street bachelorette</a></li>
+    <li><a href="charleston/bachelorette-dinner-charleston-sc.html">Group dinner spots</a></li>
+    <li><a href="charleston/charleston-bachelorette-party-themes.html">Party themes</a></li>
+  </ul>
+
+  <h2>Beach towns</h2>
+  <ul>
+    <li><a href="charleston/isle-of-palms-bachelorette-party.html">Isle of Palms</a></li>
+    <li><a href="bach/folly-beach-bachelorette-party.html">Folly Beach</a></li>
+    <li><a href="bach/folly-beach-bachelorette-activity.html">Folly Beach activities</a></li>
+  </ul>
+
+  <h2>Private shows by area</h2>
+  <ul>
+    <li><a href="bach/mid-day-bach-activity.html">Downtown Charleston</a></li>
+    <li><a href="bach/iop-bachelorette-midday.html">Isle of Palms</a></li>
+    <li><a href="bach/folly-beach-bachelorette-midday.html">Folly Beach</a></li>
+    <li><a href="bach/mount-pleasant-sc-bachelorette-midday.html">Mount Pleasant</a></li>
+    <li><a href="bach/summerville-bachelorette-activity.html">Summerville</a></li>
+    <li><a href="bach/index.html">All areas</a></li>
+  </ul>
+</aside>
+
+<!-- ============ TOP TABS ============ -->
+<nav class="tabs" aria-label="Jump to part of the day">
+  <a href="#s-boat" data-tab="morning">Morning</a>
+  <a href="#s-show" data-tab="midday">Midday</a>
+  <a href="#s-folly" data-tab="afternoon" class="opt">Afternoon</a>
+  <a href="#s-vendue" data-tab="night">Night</a>
+  <a href="#guides" data-tab="guides">Guides</a>
+</nav>
+
+<main class="feed">
+
+<!-- INTRO -->
+<section class="screen intro" id="top">
+  <div class="frame">
+    <div class="inner">
+      <h1>Charleston Bachelorette Party</h1>
+      <p class="lead">
+        One Saturday in Charleston, one screen at a time. Swipe from a morning on the
+        harbor to a private show at the rental to King Street after dark.
+      </p>
+      <div><a class="btn-show" href="#s-boat">Start the day</a></div>
+    </div>
+    <div class="swipe" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 15l6-6 6 6"/></svg>
+      Swipe up
+    </div>
+  </div>
+</section>
+
+<!-- BOAT -->
+<section class="screen" id="s-boat" data-tab="morning">
+  <div class="frame">
+    <img class="bg" src="images/boattours.png" alt="Bachelorette group on a private harbor boat cruise in Charleston" loading="eager">
+    <div class="cap">
+      <span class="time">10 AM</span>
+      <h2>Harbor Boat Tours</h2>
+      <p>Start on the water. <a href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener">Sip &amp; Sea Charleston</a> runs private cruises past the Battery and Fort Sumter, and you can bring your own mimosas.</p>
+      <a class="visit" href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener">Book a cruise</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.sipandseacharleston.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-boat"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOD -->
+<section class="screen" id="s-food" data-tab="morning">
+  <div class="frame">
+    <img class="bg" src="images/foodtour.png" alt="Guided Charleston food tour featuring Lowcountry cuisine" loading="lazy">
+    <div class="cap">
+      <span class="time">11 AM</span>
+      <h2>Food Tours</h2>
+      <p>Or eat your way through downtown. <a href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener">Bulldog Tours</a> walks the group through shrimp and grits, biscuits and Lowcountry staples.</p>
+      <a class="visit" href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener">See food tours</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.bulldogtours.com/tours/food" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-food"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN SALE HOOK -->
+<section class="screen hook" id="s-show" data-tab="midday">
+  <div class="frame">
+    <img class="bg" src="images/partay2.png" alt="Michael At Your Place private bachelorette entertainment in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">1 PM</span>
+      <h2>A Private Show at Your Rental</h2>
+      <p><a href="https://michaelatyourplace.com/" target="_blank" rel="noopener">Michael At Your Place</a> brings private male entertainment to your vacation rental. No cover charge, no ride across town, and the bride is still fresh. Midday shows run in:</p>
+      <div class="pills">
+        <a href="bach/mid-day-bach-activity.html">Downtown</a>
+        <a href="bach/iop-bachelorette-midday.html">Isle of Palms</a>
+        <a href="bach/folly-beach-bachelorette-midday.html">Folly Beach</a>
+        <a href="bach/mount-pleasant-sc-bachelorette-midday.html">Mount Pleasant</a>
+        <a href="bach/summerville-bachelorette-activity.html">Summerville</a>
+      </div>
+      <a class="btn-show" href="male-entertainer/index.html">See show details and booking</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOLLY -->
+<section class="screen" id="s-folly" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/folly-beach.png" alt="Oceanfront view for a Folly Beach bachelorette day trip" loading="lazy">
+    <div class="cap">
+      <span class="time">3 PM</span>
+      <h2>Folly Beach</h2>
+      <p>Twenty minutes from downtown: the pier, Center Street bars and casual seafood. <a href="https://visitfolly.com/" target="_blank" rel="noopener">Visit Folly</a> lists parking and beach rules before you go.</p>
+      <a class="visit" href="bach/folly-beach-bachelorette-party.html">Read the Folly Beach guide</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://visitfolly.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-folly"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- SPA -->
+<section class="screen" id="s-spa" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/spa.png" alt="Spa treatment at Earthling Day Spa in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">3 PM</span>
+      <h2>Spa Time</h2>
+      <p>Skip the sand and book massages and facials at <a href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener">Earthling Day Spa</a>, a good reset for anyone recovering from Friday night.</p>
+      <a class="visit" href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener">Book the spa</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.earthlingdayspa.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-spa"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- PAINT -->
+<section class="screen" id="s-paint" data-tab="afternoon">
+  <div class="frame">
+    <img class="bg" src="images/artpaint.png" alt="Bachelorette group paint party at a Charleston rental" loading="lazy">
+    <div class="cap">
+      <span class="time">4 PM</span>
+      <h2>Paint Party</h2>
+      <p>Bring a host to the house for a relaxed group painting session with <a href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener">Artist Mandy</a>. Easy for mixed groups and moms.</p>
+      <a class="visit" href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener">See her work</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.instagram.com/artistmandy843/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-paint"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ROOFTOP -->
+<section class="screen" id="s-vendue" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/rooftop.png" alt="Charleston rooftop bar with harbor views at sunset" loading="lazy">
+    <div class="cap">
+      <span class="time">6 PM</span>
+      <h2>Rooftop at Sunset</h2>
+      <p>Catch sunset at <a href="https://www.thevendue.com/" target="_blank" rel="noopener">The Vendue</a> before dinner. Our <a href="charleston/bachelorette-dinner-charleston-sc.html">group dinner guide</a> lists restaurants that seat 10 or more.</p>
+      <a class="visit" href="charleston/charleston-bachelorette-party-themes.html">Pick a party theme for photos</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.thevendue.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-vendue"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- THEATRE 99 -->
+<section class="screen" id="s-comedy" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/theater99.png" alt="Improv comedy stage at Theatre 99 in downtown Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">8 PM</span>
+      <h2>Improv Comedy</h2>
+      <p>An hour of local improv at <a href="https://theatre99.com/" target="_blank" rel="noopener">Theatre 99</a> on Meeting Street, then you are steps from King Street.</p>
+      <a class="visit" href="https://theatre99.com/" target="_blank" rel="noopener">See showtimes</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://theatre99.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-comedy"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- GAME SHOW -->
+<section class="screen" id="s-game" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/gameshow.png" alt="Friends competing at The Game Show Battle Rooms on King Street" loading="lazy">
+    <div class="cap">
+      <span class="time">9 PM</span>
+      <h2>Game Show Battle Rooms</h2>
+      <p>Split the group into teams at <a href="https://charlestongameshow.com/" target="_blank" rel="noopener">The Game Show Battle Rooms</a> on King Street. Loser buys the next round.</p>
+      <a class="visit" href="https://charlestongameshow.com/" target="_blank" rel="noopener">Book a room</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://charlestongameshow.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-game"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- KING STREET BARS -->
+<section class="screen" id="s-king" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/uptownsocial.png" alt="Uptown Social rooftop bar on King Street in Charleston" loading="lazy">
+    <div class="cap">
+      <span class="time">10 PM</span>
+      <h2>King Street After Dark</h2>
+      <p>Work up King Street through <a href="https://www.uptownsocialchs.com/" target="_blank" rel="noopener">Uptown Social</a> and its rooftop deck. The <a href="charleston-pub-crawls-self-guided.html">self-guided pub crawl routes</a> map the order bar by bar.</p>
+      <a class="visit" href="king-street-bachelorette.html">Read the King Street guide</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://www.uptownsocialchs.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-king"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- REPUBLIC -->
+<section class="screen" id="s-republic" data-tab="night">
+  <div class="frame">
+    <img class="bg" src="images/republic.png" alt="Republic Garden and Lounge nightlife on King Street" loading="lazy">
+    <div class="cap">
+      <span class="time">Midnight</span>
+      <h2>Close Out the Night</h2>
+      <p>DJs, bottle service and dancing at <a href="https://republicreign.com/" target="_blank" rel="noopener">Republic Garden &amp; Lounge</a>. Want the party back at the house instead? Book an <a href="male-entertainer/index.html">evening private show</a>.</p>
+      <a class="visit" href="https://republicreign.com/" target="_blank" rel="noopener">Reserve a table</a>
+    </div>
+    <div class="rail">
+      <a class="avatar" href="male-entertainer/index.html"><span class="ico">P</span>Show</a>
+      <a href="https://republicreign.com/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg></span>Visit</a>
+      <button type="button" class="share" data-id="s-republic"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M7 8l5-5 5 5"/></svg></span><span class="lbl">Share</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES + FOOTER -->
+<section class="guides" id="guides" data-tab="guides">
+  <div class="wrap">
+    <h2 class="big">Plan the Rest of the Weekend</h2>
+    <p class="intro-copy">
+      The full Friday-to-Sunday version is in the
+      <a href="charleston/charleston-bachelorette-itinerary.html">Charleston bachelorette itinerary</a>.
+      These guides cover the budget, the house and the beach towns.
     </p>
 
-    <p class="mb-2">
-
-      <a href="index.html">Home</a> ·
-
-      <a href="about.html">About</a> ·
-
-      <a href="privacy-policy.html">Privacy Policy</a>
-
-    </p>
-
-    <small>
-      © <span id="year"></span>
-      BachelorettePartay.com. All rights reserved.
-    </small>
-
+    <div class="row g-5">
+      <div class="col-md-4 g-col">
+        <h3>Plan the weekend</h3>
+        <ul>
+          <li><a href="charleston/charleston-bachelorette-itinerary.html">Weekend itinerary<small>Friday to Sunday, stop by stop</small></a></li>
+          <li><a href="charleston/charleston-bachelorette-party-cost.html">What it costs<small>Per-person budget breakdown</small></a></li>
+          <li><a href="charleston/large-bachelorette-party-charleston.html">Large groups<small>Planning for 12 or more</small></a></li>
+          <li><a href="charleston/where-to-stay.html">Where to stay<small>Neighborhoods, rentals and hotels</small></a></li>
+          <li><a href="charleston/free-parking-downtown-charleston.html">Free parking downtown<small>Times, lots and restrictions</small></a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 g-col">
+        <h3>The night out</h3>
+        <ul>
+          <li><a href="charleston-pub-crawls-self-guided.html">Self-guided pub crawls<small>Routes along King Street</small></a></li>
+          <li><a href="king-street-bachelorette.html">King Street bachelorette<small>Bars, shops and late spots</small></a></li>
+          <li><a href="charleston/bachelorette-dinner-charleston-sc.html">Group dinner spots<small>Restaurants that seat a crowd</small></a></li>
+          <li><a href="charleston/charleston-bachelorette-party-themes.html">Party themes<small>Coastal cowgirl, disco, nautical</small></a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 g-col">
+        <h3>Beach towns</h3>
+        <ul>
+          <li><a href="charleston/isle-of-palms-bachelorette-party.html">Isle of Palms<small>Beach houses and Front Beach bars</small></a></li>
+          <li><a href="bach/folly-beach-bachelorette-party.html">Folly Beach<small>Center Street and the pier</small></a></li>
+          <li><a href="bach/folly-beach-bachelorette-activity.html">Folly Beach activities<small>Daytime ideas on the island</small></a></li>
+          <li><a href="male-entertainer/index.html">Private show at your rental<small>Any beach town or downtown</small></a></li>
+        </ul>
+      </div>
+    </div>
   </div>
 
-</footer>
+  <footer>
+    <div class="wrap" style="max-width:900px;margin:0 auto;">
+      <div class="brand mb-2">Bachelorette Partay</div>
+      <p class="mb-3">An independent local guide to planning a bachelorette party in Charleston, SC.</p>
+      <p class="mb-3">
+        <a href="index.html">Home</a>
+        <a href="male-entertainer/index.html">Private show</a>
+        <a href="about.html">About</a>
+        <a href="privacy-policy.html">Privacy policy</a>
+      </p>
+      <small>&copy; <span id="year"></span> BachelorettePartay.com. All rights reserved.</small>
+    </div>
+  </footer>
+</section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</main>
 
 <script>
-document.getElementById('year').textContent =
-  new Date().getFullYear();
-</script>
+document.getElementById('year').textContent = new Date().getFullYear();
 
+/* Mark the screen in view: drives the caption reveal and the active tab */
+const tabs = document.querySelectorAll('.tabs a');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('live');
+    const t = e.target.dataset.tab;
+    tabs.forEach(a => a.classList.toggle('on', a.dataset.tab === t));
+  });
+}, { threshold: 0.6 });
+document.querySelectorAll('.screen, .guides').forEach(s => io.observe(s));
+
+/* Share a single screen */
+document.querySelectorAll('.share').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const url = location.origin + location.pathname + '#' + btn.dataset.id;
+    const lbl = btn.querySelector('.lbl');
+    try {
+      if (navigator.share) { await navigator.share({ title: document.title, url }); return; }
+      await navigator.clipboard.writeText(url);
+      lbl.textContent = 'Copied';
+    } catch (err) {
+      lbl.textContent = 'Copy failed';
+    }
+    setTimeout(() => { lbl.textContent = 'Share'; }, 2000);
+  });
+});
+</script>
 </body>
 </html>
