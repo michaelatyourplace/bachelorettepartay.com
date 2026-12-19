@@ -1,356 +1,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Self-guided Charleston bachelorette pub crawl: a walkable King Street bar route with stop order, walking times and tips for the bride's crew.">
-    <meta name="robots" content="index, follow">
-    <title>Charleston Bachelorette Pub Crawl</title>
-    <!-- Use Tailwind CSS for a clean, modern look and easy customization -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="canonical" href="https://bachelorettepartay.com/charleston-pub-crawls-self-guided.html">
-    <!-- Bootstrap CSS for grid and modal functionality -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <style>
-        /* Custom styles to enhance the Bootstrap layout with Tailwind aesthetics */
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #fce4ec; /* Light pink background */
-        }
-        .container {
-            max-width: 900px;
-        }
-        .hero {
-            background-color: #f8bbd0; /* Darker pink for hero section */
-            border-radius: 1rem;
-        }
-        .content-section {
-            background-color: #fff;
-            border-radius: 1rem;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        .card-row {
-            margin-bottom: 1.5rem;
-        }
-        .venue-card {
-            background-color: #fff9fb;
-            border-left: 4px solid #f06292;
-            padding: 1rem;
-            margin-bottom: 1rem;
-            border-radius: 0.5rem;
-        }
-        .pro-tip {
-            background-color: #fff3e0;
-            border-left: 4px solid #ff9800;
-            padding: 1rem;
-            margin: 1rem 0;
-            border-radius: 0.5rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Charleston Bar Crawl: Self-Guided King Street Pub Crawl Route</title>
+<meta name="description" content="A free self-guided Charleston bar crawl for bachelorette groups: the King Street route stop by stop, from Uptown Social to Ritual Rooftop, with timing, cover and dress code tips.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://bachelorettepartay.com/charleston-pub-crawls-self-guided">
+<meta name="theme-color" content="#2a0d12">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Self-Guided Charleston Bar Crawl for Bachelorettes">
+<meta property="og:description" content="The King Street bar crawl route, stop by stop, with timing and tips.">
+<meta property="og:url" content="https://bachelorettepartay.com/charleston-pub-crawls-self-guided">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --wine:#2a0d12;
+  --wine-2:#3d141b;
+  --rose:#f2b8c6;
+  --bone:#efe6dc;
+  --moss:#8a9a7b;
+  --gold:#c9a24a;
+  --gothic:'UnifrakturMaguntia','Old English Text MT',serif;
+}
+body{
+  background:var(--wine);color:var(--bone);
+  font-family:'Archivo',system-ui,sans-serif;font-size:1.04rem;line-height:1.72;
+}
+a{color:var(--rose);text-underline-offset:3px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+h1,h2,.gothic{font-family:var(--gothic);font-weight:400;line-height:1.02;letter-spacing:.01em}
+h3{font-weight:700;font-size:1.2rem}
+.measure{max-width:680px;margin:0 auto;padding:0 22px}
+
+/* nav */
+.topnav{border-bottom:1px solid rgba(239,230,220,.14)}
+.topnav .brand{font-family:var(--gothic);font-size:1.7rem;color:var(--bone);text-decoration:none}
+.topnav .nav-link{color:var(--bone);font-weight:600;font-size:.93rem}
+.topnav .nav-link:hover,.topnav .nav-link.active{color:var(--rose)}
+.navbar-toggler{border-color:rgba(239,230,220,.4)}
+.navbar-toggler-icon{filter:invert(1)}
+.btn-show{
+  display:inline-block;background:var(--rose);color:var(--wine);font-weight:700;
+  border-radius:999px;padding:.65rem 1.25rem;text-decoration:none;border:0
+}
+.btn-show:hover{background:var(--bone);color:var(--wine)}
+
+/* header */
+.post-head{padding:64px 0 28px}
+.post-head h1{font-size:clamp(2.8rem,7vw,4.6rem);margin-bottom:18px}
+.byline{color:var(--moss);font-size:.9rem}
+.lede{font-size:1.15rem;color:rgba(239,230,220,.92)}
+.hero-img{
+  display:block;width:calc(100% - 44px);max-width:900px;margin:12px auto 0;
+  aspect-ratio:16/9;object-fit:cover;border-radius:18px;background:var(--wine-2)
+}
+
+/* body copy */
+.post h2{font-size:clamp(2rem,4.4vw,2.8rem);margin:64px 0 16px}
+.post p{color:rgba(239,230,220,.9)}
+.note{
+  border-left:3px solid var(--gold);padding:4px 0 4px 18px;margin:22px 0;
+  color:rgba(239,230,220,.9)
+}
+.note strong{color:var(--gold)}
+
+/* THE ROUTE: the signature element, a walked line down King Street */
+.route{list-style:none;padding:0;margin:30px 0 0;position:relative}
+.route::before{
+  content:"";position:absolute;left:21px;top:8px;bottom:8px;width:2px;
+  background:repeating-linear-gradient(var(--rose) 0 8px,transparent 8px 16px);
+}
+.route > li{position:relative;padding:0 0 38px 66px}
+.route > li:last-child{padding-bottom:0}
+.stop-no{
+  position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;
+  background:var(--wine);border:2px solid var(--rose);color:var(--rose);
+  display:grid;place-items:center;font-family:var(--gothic);font-size:1.45rem;line-height:1
+}
+.route > li.detour .stop-no{border-style:dashed;color:var(--moss);border-color:var(--moss);font-size:1rem;font-family:'Archivo',sans-serif;font-weight:700}
+.route h3{margin:6px 0 4px;font-size:1.3rem}
+.route .where{font-size:.86rem;color:var(--moss);margin-bottom:8px}
+.route p{margin-bottom:8px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.88rem;color:rgba(239,230,220,.78)}
+.facts b{color:var(--bone);font-weight:600}
+
+/* before-you-go grid */
+.prep{display:grid;grid-template-columns:1fr 1fr;gap:26px 34px;margin-top:8px}
+.prep h3{font-size:1.05rem;color:var(--rose);margin-bottom:4px}
+.prep p{font-size:.95rem;margin:0}
+@media(max-width:576px){.prep{grid-template-columns:1fr}}
+
+/* after-party */
+.after{
+  background:var(--wine-2);border:1px solid rgba(242,184,198,.25);
+  border-radius:18px;padding:30px;margin-top:22px
+}
+
+/* keep planning */
+.links-list{list-style:none;padding:0;margin:0;columns:2;column-gap:34px}
+.links-list li{break-inside:avoid;border-top:1px solid rgba(239,230,220,.14)}
+.links-list a{display:block;padding:10px 0;color:var(--bone);text-decoration:none;font-weight:600}
+.links-list a:hover{color:var(--rose)}
+@media(max-width:576px){.links-list{columns:1}}
+
+footer{margin-top:80px;padding:34px 0;border-top:1px solid rgba(239,230,220,.14);color:var(--moss);font-size:.88rem}
+footer a{color:var(--bone);text-decoration:none;margin-right:16px}
+footer .brand{font-family:var(--gothic);font-size:1.6rem;color:var(--bone)}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Self-Guided Charleston Bar Crawl for Bachelorettes",
+  "description":"The King Street bar crawl route stop by stop, with timing, cover and dress code tips.",
+  "author":{"@type":"Person","name":"Susan"},
+  "datePublished":"2025-07-05",
+  "dateModified":"2026-12-19",
+  "mainEntityOfPage":"https://bachelorettepartay.com/charleston-pub-crawls-self-guided",
+  "publisher":{"@type":"Organization","name":"Bachelorette Partay","url":"https://bachelorettepartay.com/"}
+}
+</script>
 </head>
-<!-- Navigation Bar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-    <div class="container">
-        <a class="navbar-brand fw-bold" href="https://bachelorettepartay.com">Bachelorette Partay</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="about.html">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="charleston-pub-crawls-self-guided.html">Bar crawl</a>
-                </li>
-            </ul>
-        </div>
+
+<body>
+
+<nav class="navbar navbar-expand-lg topnav">
+  <div class="container">
+    <a class="brand" href="index.html">Bachelorette Partay</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="charleston/charleston-bachelorette-itinerary.html">Itinerary</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="charleston-pub-crawls-self-guided">Bar Crawl</a></li>
+        <li class="nav-item"><a class="nav-link" href="charleston/where-to-stay.html">Where to Stay</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn-show" href="male-entertainer/index.html">Private Show</a></li>
+      </ul>
     </div>
+  </div>
 </nav>
 
-<body class="bg-gray-100">
+<main class="post">
 
-    <div class="container mx-auto px-4 py-8">
-        <!-- Hero Section -->
-        <div class="hero text-center py-12 mb-12">
-            <h1 class="text-2xl sm:text-4xl md:text-6xl font-extrabold text-pink-900 mb-4">
-                Charleston Bachelorette Pub Crawl
-            </h1>
-            <p class="text-sm text-pink-800 italic">By Susan / 07/05/2025</p>
-            <p class="text-lg text-pink-800 italic mt-2">
-                <i class="fa-solid fa-star"></i> Tip: This guide is free and doesn't limit you to one planner and their partners.
-            </p>
-        </div>
+<header class="post-head">
+  <div class="measure">
+    <h1>Self-Guided Charleston Bar Crawl for Bachelorettes</h1>
+    <p class="byline">By Susan. Updated December 19, 2026.</p>
+    <p class="lede">
+      Every organized pub crawl in Charleston ends up at the same King Street bars.
+      Walk the route yourself, skip the $30 to $50 per-person tour fee, and spend it
+      on drinks instead. Here is the order, stop by stop.
+    </p>
+  </div>
+  <img class="hero-img mt-4" src="images/about.png" alt="Bachelorette group out on King Street in Charleston at night" width="900" height="506">
+</header>
 
-        <!-- Animated Photo Section -->
-        <div class="text-center mb-12">            
-            <div class="space-y-6">
-                <!-- Photo 1 -->
-                <div class="photo-card inline-block" data-bs-toggle="modal" data-bs-target="#photoModal1">
-                    <!-- Clickable thumbnail image. Replace with your own image. -->
-                    <img src="images/about.png" alt="bachelorette party photo" class="rounded-xl w-full h-auto">
-                </div>
-            </div>
-        </div>
+<div class="measure">
 
-        <!-- Main Content -->
-        <div class="content-section p-6 my-12">
-            <h2 class="text-3xl font-bold text-gray-800 mb-4 text-center">Purpose of the Guide - Bar Crawl Charleston</h2>
-            <p class="text-gray-600 mb-4">
-                Year-round parties flock to Charleston, SC looking for an amazing time. There are so many wonderful places to travel, restaurants to eat, and Charleston things to do, so why not? Bachelorettes, Charleston knows you are coming, so a lot of effort is taken to gain your attention in every way possible to make you comfortable and get you on board with an agenda. This blog will help you with the Charleston pub crawl portion of the night's journey, for any season in Charleston.
-                Check out the <a href="./index.html">Charleston bachelorette</a> page.
-            </p>
-            <p class="text-gray-600">
-                The same places your Charleston pub tours guide or crawler offers with all the packages and perks... you will end up at anyway. Charleston is small, every popular place is on everyone's guide, tour, and so on. Plus, when you're walking down King Street, you are not going to miss these places.
-            </p>
-            <div class="pro-tip mt-4">
-                <p class="text-gray-800 mb-2"><i class="fa-solid fa-lightbulb text-yellow-600"></i> <strong>Money-Saving Tip:</strong></p>
-                <p class="text-gray-700 text-sm">Self-guided crawls can save you $30-50 per person compared to organized tours. Use that money for drinks, food, or a nice brunch the next day!</p>
-            </div>
-        </div>
+  <h2>Why Skip the Paid Pub Crawl</h2>
+  <p>
+    Charleston is small. The bars a tour company walks you to are the same bars you would
+    pass anyway on <a href="king-street-bachelorette.html">King Street</a>, and most packaged
+    crawls only send you to their partners. Going self-guided lets the group set its own pace,
+    split up for a detour, and stay longer wherever the music is good.
+  </p>
+  <p>
+    Plan it as the second half of the night. Book a <a href="charleston/bachelorette-dinner-charleston-sc.html">group dinner downtown</a>
+    first, match outfits from the <a href="charleston/charleston-bachelorette-party-themes.html">party themes guide</a>,
+    and start walking around 9 PM.
+  </p>
 
-        <!-- Self-Guided Pub Crawl List -->
-        <div class="content-section p-6 my-12">
-            <h3 class="text-3xl font-bold text-gray-800 mb-4 text-center">Self Guided Charleston Pub Crawl List</h3>
-            <p class="text-gray-600 mb-4">
-                A lot of businesses are part of the Charleston bar crawls, private event planning, and tour guides. You have already booked with several other partners they have. Any business who is not a friend misses the chance to even compete for your time, which I fall under.
-            </p>
-            <p class="text-gray-600 mb-4">
-                I am going to include a self-guided pub crawl guide for those who want to save money, make it affordable, pick their own path, try something different, and list places that may not be on the partnership list that you might miss out on. It is not a hidden path guide; these places can't be missed.
-            </p>
-            <div class="pro-tip">
-                <p class="text-gray-800 mb-2"><i class="fa-solid fa-clock text-yellow-600"></i> <strong>Best Times to Start:</strong></p>
-                <p class="text-gray-700 text-sm">Begin your crawl around 8-9 PM on Friday or Saturday. Earlier means shorter lines but less energy; later means peak crowds and atmosphere. Most venues stay open until 2 AM.</p>
-            </div>
-        </div>
+  <div class="note">
+    <strong>Timing:</strong> start between 8 and 9 PM on a Friday or Saturday. Earlier means
+    shorter lines; later means bigger crowds. Most bars close at 2 AM, and with time inside each
+    stop the full route takes four to five hours.
+  </div>
 
-        <!-- The King Street Walk -->
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">The King Street Walk for Charleston Pub Tours</h4>
-            <p class="text-gray-600 mb-4">
-                An easy layout of the places below, it's one straight line with a side turn in the middle:
-            </p>
-            <ul class="list-disc list-inside text-gray-600 ml-4 space-y-1">
-                <li>Uptown Social</li>
-                <li>Prohibition</li>
-                <li>Club Republic</li>
-                <li>Side Street Ann - Dudleys, The Music Farm, Bodega</li>
-                <li>Ritual Rooftop bar</li>
-                <li>Frontier Lounge</li>
-            </ul>
-            <div class="mt-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-400">
-                <p class="text-gray-700 text-sm"><i class="fa-solid fa-map-location-dot text-blue-600"></i> <strong>Walking Distance:</strong> The entire route is approximately 1.2 miles and takes 20-25 minutes of straight walking. With stops at each venue, plan for 4-5 hours total.</p>
-            </div>
-        </div>
+  <h2>The King Street Bar Crawl Route</h2>
+  <p>
+    The route runs south down Upper King Street from Spring Street, with one side street
+    detour onto Ann Street, and finishes on Calhoun Street by Marion Square. It is one
+    straight walk, so nobody needs a map after the first stop.
+  </p>
 
-        <!-- Charleston Pub Crawl Itinerary -->
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">Charleston Pub Crawl Itinerary</h4>
-            <p class="text-gray-600 mb-4">
-                This self-guided tour is a bar crawl where everything will be in walking distance, and King Street is where you will be. This street is the perfect place to spend a whole Friday or Saturday night until 2 am eating, clubbing, and bar hopping all night.
-            </p>
-            <p class="text-gray-600 mb-4">
-                The most amazing part is the city of Charleston shuts down 2-lane traffic so all traffic is going one way, and there is a strong police and security presence to have a level of safety present, so here we go.
-            </p>
-            <p class="text-gray-600 mb-4">
-                This guide walks us right up to the corner of King and Calhoun Street where you may start considering an Uber because it's too far to walk. Everyone and I mean everyone will end up on the corner of King Street and Spring Street right where a very popular bar called Uptown Social is located.
-            </p>
-            <p class="text-gray-600 mb-4">
-                This is one of the only places you will be standing in line at per the event. They always have events going, live music, and offer a great time with younger crowds.
-            </p>
-            <p class="text-gray-600 mb-4">
-                A lot of pub crawls offer you the VIP treatment to get into a bar first without waiting in a line but, this is the only place that really has a line and probably a must-stop.
-            </p>
+  <ol class="route">
+    <li>
+      <span class="stop-no">1</span>
+      <h3>Uptown Social</h3>
+      <p class="where">King Street at Spring Street</p>
+      <p>
+        Every group ends up at <a href="https://www.uptownsocialchs.com/" target="_blank" rel="noopener">Uptown Social</a>
+        eventually, so start here while the line is short. Expect live DJs or bands, a packed dance floor
+        and a crowd mostly in their twenties and early thirties. It is the one stop on this crawl where
+        you will reliably wait in line.
+      </p>
+      <div class="facts"><span><b>Cover:</b> usually $5 to $10</span><span><b>Dress:</b> no athletic wear or flip-flops</span></div>
+    </li>
 
-            <!-- Uptown Social Details -->
-            <div class="venue-card">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-music"></i> Stop 1: Uptown Social</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>What to Expect:</strong> High-energy dance floor with live DJs or bands most nights. Dress code enforced - no athletic wear or flip flops.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Cover Charge:</strong> Typically $5-10 depending on the night and performer.</p>
-                <p class="text-gray-600 text-sm"><strong>Vibe:</strong> Young professional crowd (21-35), loud music, packed dance floor. Perfect for kicking off the night with energy.</p>
-            </div>
-        </div>
+    <li>
+      <span class="stop-no">2</span>
+      <h3>Prohibition</h3>
+      <p class="where">547 King Street, at Wolfe Street</p>
+      <p>
+        <a href="https://prohibitioncharleston.com/" target="_blank" rel="noopener">Prohibition</a>
+        is a Jazz Age speakeasy with craft cocktails and live music. It is a restaurant first and
+        <a href="https://www.opentable.com/r/prohibition-charleston" target="_blank" rel="noopener">dinner runs until about 10 PM</a>,
+        so make it an early stop for a round and a few small plates before the clubs fill up.
+      </p>
+      <div class="facts"><span><b>Vibe:</b> lower lights, easier to talk</span><span><b>Good for:</b> regrouping</span></div>
+    </li>
 
-        <!-- Charleston SC King Street bar crawling at its best -->
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">Charleston SC King Street Bar Crawling at Its Best</h4>
-            <p class="text-gray-600 mb-4">
-                After you leave Uptown Social the next well-positioned place to go is Prohibition, it offers a Jazz Age feel vibe and has great reviews. That alone is enough to pay them a visit on your trip. While there, you may encounter some great live music and the food is amazing as well.
-            </p>
+    <li>
+      <span class="stop-no">3</span>
+      <h3>Republic Garden &amp; Lounge</h3>
+      <p class="where">King Street at Ann Street</p>
+      <p>
+        Every guided and self-guided crawl stops at <a href="https://republicreign.com/" target="_blank" rel="noopener">Republic</a>
+        for a photo in front of the "You Are Beautiful" sign. Different music plays on each level,
+        from Top 40 to hip-hop to EDM. For most groups this is where the night peaks.
+      </p>
+      <div class="facts"><span><b>Dress:</b> upscale casual to club wear</span><span><b>Must do:</b> the sign photo</span></div>
+    </li>
 
-            <!-- Prohibition Details -->
-            <div class="venue-card">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-martini-glass-citrus"></i> Stop 2: Prohibition</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>What to Expect:</strong> Speakeasy-themed bar with craft cocktails and 1920s atmosphere. Lower lighting, intimate seating areas.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Signature Drinks:</strong> Try their prohibition-era cocktails - the bartenders know their craft.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Food:</strong> Small plates and shareables available. Great for a bite between drinks.</p>
-                <p class="text-gray-600 text-sm"><strong>Vibe:</strong> More sophisticated and conversation-friendly than Uptown. Good place to regroup and plan the rest of your night.</p>
-            </div>
+    <li class="detour">
+      <span class="stop-no">Ann</span>
+      <h3>Side Street Detour: Ann Street</h3>
+      <p class="where">Turn at the Republic corner</p>
+      <p>
+        Ann Street is the natural halfway break. Dudley's on Ann at 42 Ann Street is downtown's
+        longest-running gay bar, with drag shows Wednesday through Sunday, and the shows are a bachelorette favorite.
+        <a href="https://www.musicfarm.com/" target="_blank" rel="noopener">The Music Farm</a> books touring
+        and local acts, so check the calendar before your trip and buy tickets ahead.
+        Bodega, in the old 1850 train depot at 23 Ann Street, is a breakfast sandwich and Bloody Mary spot,
+        so save it for the morning after.
+      </p>
+      <div class="facts"><span><b>Use it for:</b> a bathroom break, food, or splitting the group</span></div>
+    </li>
 
-            <p class="text-gray-600 mb-4 mt-6">
-                The next stop on the walk is Club Republic, it is a happening party spot. Every guided tour and non-guided ends up here and gets a picture taken in front of the "You Are Beautiful" lighting they have in the backdrop. It is another Hot Spot and a must-stop.
-            </p>
+    <li>
+      <span class="stop-no">4</span>
+      <h3>Ritual Rooftop</h3>
+      <p class="where">145 Calhoun Street, third floor, at King and Calhoun</p>
+      <p>
+        Back on King, walk past Hotel Bennett and Marion Square, cross King and turn right onto Calhoun.
+        Ritual is a Tulum-style rooftop restaurant and lounge where DJs take over after dark, with views
+        over Marion Square. Drinks cost more than earlier stops, but it is the best view on the route.
+      </p>
+      <div class="facts"><span><b>Vibe:</b> upscale, a little calmer</span><span><b>Good for:</b> photos and a slower round</span></div>
+    </li>
 
-            <!-- Club Republic Details -->
-            <div class="venue-card">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-camera"></i> Stop 3: Club Republic</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>What to Expect:</strong> Multi-level nightclub with different music on each floor. The famous "You Are Beautiful" neon sign is a must-get photo op.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Music:</strong> Top 40, hip-hop, and electronic dance music depending on the floor and night.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Dress Code:</strong> Upscale casual to club wear. No athletic gear.</p>
-                <p class="text-gray-600 text-sm"><strong>Vibe:</strong> Peak party energy, diverse crowd, Instagram-worthy moments. This is where your night peaks!</p>
-            </div>
+    <li>
+      <span class="stop-no">5</span>
+      <h3>Frontier Lounge</h3>
+      <p class="where">135 Calhoun Street</p>
+      <p>
+        Finish next door at Frontier Lounge, a 1970s-style dive bar with retro wallpaper and a
+        country twist in the old Mynt nightclub space. Cheap drinks, strong pours and fewer tourists,
+        for whoever is still standing.
+      </p>
+      <div class="facts"><span><b>Vibe:</b> laid-back and local</span></div>
+    </li>
+  </ol>
 
-            <p class="text-gray-600 mt-6">
-                I will make a quick mention of Ann Street which is on the corner where Republic is located. You have Dudleys where you can find a drag show, The Music Farm which may have a long line per who is in town performing, and a neat little alley to the right of eateries like Bodega. I would check The Music Farm for events while in Charleston.
-            </p>
+  <div class="note">
+    <strong>Getting home:</strong> Calhoun Street is the far end of the walk. Pick a meeting spot
+    in case anyone gets separated (the Hotel Bennett entrance is easy to find) and expect 15 to 20 minute
+    Uber and Lyft waits after 1 AM. Driving in? Read the <a href="charleston/free-parking-downtown-charleston.html">free downtown parking guide</a> first.
+  </div>
 
-            <!-- Ann Street Side Quest -->
-            <div class="venue-card mt-4">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-turn-up"></i> Side Street Detour: Ann Street</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>Dudleys:</strong> Known for their legendary drag shows and themed party nights. Check their schedule in advance - shows often sell out.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>The Music Farm:</strong> Live concert venue hosting local and touring acts. If your favorite artist is in town, this is worth the detour. Purchase tickets in advance.</p>
-                <p class="text-gray-600 text-sm"><strong>Bodega:</strong> Tucked-away taco spot perfect for late-night munchies. Cash-friendly prices and delicious street-style tacos.</p>
-            </div>
-
-            <div class="pro-tip mt-4">
-                <p class="text-gray-800 mb-2"><i class="fa-solid fa-shoe-prints text-yellow-600"></i> <strong>Walking Break Tip:</strong></p>
-                <p class="text-gray-700 text-sm">Ann Street is the perfect midpoint for a bathroom break, food stop, or to split the group if some want live music and others want to keep dancing. Regroup at the next stop!</p>
-            </div>
-        </div>
-        
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">Final Stops on the Route</h4>
-            <p class="text-gray-600 mb-4">
-                Let's get back on King Street. From that corner, there is not much except for eateries and some walking. Just keep walking and pass Hotel Bennett and then a big field called Marion Square. This is the last place I will mention on the pub crawl because all else is out of the walking range anyone would want.
-            </p>
-            <p class="text-gray-600 mb-4">
-                The places I am mentioning are across the street and located on Calhoun Street, so you cross King Street and make a right at the Walgreens. The first place is Ritual Rooftop bar, if you are still in the mood buy a drink and feel it out. The last stop I will mention is Frontier Lounge, and I would do the same. They are 2 little adds within the walk that are worth mentioning.
-            </p>
-
-            <!-- Ritual Rooftop -->
-            <div class="venue-card">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-building"></i> Stop 4 (Optional): Ritual Rooftop Bar</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>What to Expect:</strong> Elevated rooftop experience with city views. More upscale and relaxed atmosphere.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Drinks:</strong> Craft cocktails and wine selection. Pricier than earlier stops but quality atmosphere.</p>
-                <p class="text-gray-600 text-sm"><strong>Vibe:</strong> Wind-down energy. Perfect if you want to end the night with conversation and views rather than loud music.</p>
-            </div>
-
-            <!-- Frontier Lounge -->
-            <div class="venue-card mt-3">
-                <h4 class="text-lg font-bold text-pink-700 mb-2"><i class="fa-solid fa-mug-hot"></i> Stop 5 (Optional): Frontier Lounge</h4>
-                <p class="text-gray-600 text-sm mb-2"><strong>What to Expect:</strong> Dive bar charm with a neighborhood feel. Less touristy, more local.</p>
-                <p class="text-gray-600 text-sm mb-2"><strong>Drinks:</strong> Standard bar fare, reasonable prices, strong pours.</p>
-                <p class="text-gray-600 text-sm"><strong>Vibe:</strong> Laid-back and casual. Great for ending the night if your group is still standing but wants a chill environment.</p>
-            </div>
-
-            <div class="pro-tip mt-4">
-                <p class="text-gray-800 mb-2"><i class="fa-solid fa-taxi text-yellow-600"></i> <strong>Getting Home:</strong></p>
-                <p class="text-gray-700 text-sm">By the time you reach Ritual and Frontier, you're at the northern end of King Street. Pre-arrange ride-shares or have a designated meeting spot. Wait times for Uber/Lyft can be 15-20 minutes after 1 AM on weekends.</p>
-            </div>
-        </div>
-
-        <!-- Self Guided Pub Crawl Charleston SC -->
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">Self Guided Pub Crawl Charleston SC</h4>
-            <p class="text-gray-600 mb-4">
-                This nightclub hopping I have written about is an observation from someone who doesn't gain or lose from the mentions. This is not a planned-out path of people I have business partnerships with or met before in life. You can pull up a Google Maps and I have walked you down King Street of happening places on the path. This list can fill up all of your time.
-            </p>
-            <p class="text-gray-600 mb-4">
-                I did not mention places to eat that are open or what food these places sell but places to get boozed up and happy while in Charleston SC. If drinking, big crowds, and social is your thing then here is a self-guided bar crawl free of charge. Below I will list some entertainment ideas as well of things to do back at the rental or entertainment places to go.
-            </p>
-
-            <!-- Quick Tips Section -->
-            <div class="mt-6 p-4 bg-pink-50 rounded-lg border-2 border-pink-200">
-                <h4 class="text-lg font-bold text-pink-800 mb-3"><i class="fa-solid fa-list-check"></i> Quick Crawl Tips</h4>
-                <ul class="text-gray-700 text-sm space-y-2">
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Wear comfortable shoes - you'll be walking and dancing for hours</li>
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Bring a portable phone charger - you'll be taking lots of photos</li>
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Have a group chat and designate a "herder" to keep everyone together</li>
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Bring cash for tips and any venues that don't take cards</li>
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Set a meeting spot in case anyone gets separated (Hotel Bennett is a good landmark)</li>
-                    <li><i class="fa-solid fa-check text-pink-600"></i> Eat a solid dinner before you start - bar food is expensive and lines are long</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Charleston Pub Crawl Nightlife -->
-        <div class="content-section p-6 my-12">
-            <h2 class="text-3xl font-bold text-gray-800 mb-4 text-center">Charleston Pub Crawl NightLife</h2>
-            <p class="text-gray-600 mb-4">
-                These ideas of things to do that are aimed at adult parties and are worth the idea. They are not on the popular tour guide.
-            </p>
-            <h3 class="text-xl font-semibold text-pink-700 mb-2">Female Entertainers - Club Cheetahs</h3>
-            <p class="text-gray-600 mb-4">
-                There are so many replacements with an agenda for the original now geared for you, so go see the real thing. They do this because they don't want to be called strippers but are being burlesque, drag shows, pole dancing, servers, butlers, or art stuff whether male or female.
-            </p>
-            <div class="p-3 bg-gray-50 rounded border-l-4 border-gray-400 mb-4">
-                <p class="text-gray-600 text-sm"><strong>Location:</strong> Located off Meeting Street, about a 10-minute drive from King Street. Uber is recommended.</p>
-                <p class="text-gray-600 text-sm mt-2"><strong>What to Know:</strong> Full bar, ATM on-site, and table service available. Call ahead for large groups or bottle service.</p>
-            </div>
-
-            <h3 class="text-xl font-semibold text-pink-700 mb-2 mt-6">Michael At Your Place - <a href="https://michaelatyourplace.com" class="text-pink-600 hover:text-pink-800 underline">Charleston Male Stripper</a></h3>
-            <p class="text-gray-600 mb-4">
-              An independent dancer you book directly, not through an agency, so the price stays lower. Shows run $200 for up to 90 minutes and can go from tame to wild depending on your group, with a real choreographed performance at your private location.
-            </p>
-            <div class="p-3 bg-gray-50 rounded border-l-4 border-gray-400">
-              <p class="text-gray-600 text-sm"><strong>Why Book Direct:</strong> No agency markup, and you talk with him directly about your group's preferences and comfort level. Pay on arrival by cash, Venmo, or Cash App.</p>
-              <p class="text-gray-600 text-sm mt-2"><strong>Perfect For:</strong> House parties, Airbnb rentals, or hotel suites in Charleston, Mount Pleasant, Folly Beach, and Isle of Palms. Brunch or late-night shows, customized to your group's energy.</p>
-              <p class="text-gray-600 text-sm mt-2"><strong>Booking Tip:</strong> Last-minute dates are welcome, but book 2–3 weeks ahead for peak-season weekends (April–October). Call or text <a href="tel:+18433609438" class="text-pink-600 underline">843-360-9438</a>.</p>
-            </div>
-
-            <div class="pro-tip mt-6">
-                <p class="text-gray-800 mb-2"><i class="fa-solid fa-calendar-days text-yellow-600"></i> <strong>Plan Your Itinerary Wisely:</strong></p>
-                <p class="text-gray-700 text-sm">If booking entertainment at your rental, schedule it before the pub crawl (7-8 PM) or for a different night. Trying to coordinate everyone back to a rental at midnight rarely works out!</p>
-            </div>
-        </div>
-
-        <!-- Bonus Section: What to Know -->
-        <div class="content-section p-6 my-12">
-            <h4 class="text-3xl font-bold text-gray-800 mb-4 text-center">Before You Go: Important Details</h4>
-            
-            <div class="grid md:grid-cols-2 gap-4 mt-6">
-                <div class="p-4 bg-blue-50 rounded-lg">
-                    <h4 class="font-bold text-blue-800 mb-2"><i class="fa-solid fa-id-card"></i> ID & Dress Code</h4>
-                    <p class="text-gray-700 text-sm">Everyone needs a valid ID, no exceptions. Most clubs enforce dress codes: no athletic wear, torn clothing, or flip-flops. Heels or nice shoes recommended.</p>
-                </div>
-                
-                <div class="p-4 bg-green-50 rounded-lg">
-                    <h4 class="font-bold text-green-800 mb-2"><i class="fa-solid fa-dollar-sign"></i> Budget Planning</h4>
-                    <p class="text-gray-700 text-sm">Expect $10-15 per drink, $5-10 cover charges, and $50-100 total per person for the night including tips and late-night food.</p>
-                </div>
-                
-                <div class="p-4 bg-purple-50 rounded-lg">
-                    <h4 class="font-bold text-purple-800 mb-2"><i class="fa-solid fa-calendar-check"></i> Best Nights</h4>
-                    <p class="text-gray-700 text-sm">Friday and Saturday are peak nights with longest hours and best energy. Thursday is "college night" at some venues. Avoid Sunday-Wednesday for nightlife.</p>
-                </div>
-                
-                <div class="p-4 bg-orange-50 rounded-lg">
-                    <h4 class="font-bold text-orange-800 mb-2"><i class="fa-solid fa-shield-halved"></i> Safety First</h4>
-                    <p class="text-gray-700 text-sm">Travel in groups, use the buddy system, watch your drinks, and have a plan for getting home. Charleston is safe but stay aware of your surroundings.</p>
-                </div>
-            </div>
-
-            <div class="mt-6 p-4 bg-pink-100 rounded-lg border-2 border-pink-300">
-                <p class="text-gray-800 text-center"><i class="fa-solid fa-heart text-pink-600"></i> <strong>Most Important:</strong> Have fun, make memories, and celebrate the bride! Charleston nightlife is unforgettable when you embrace the energy and go with the flow.</p>
-            </div>
-        </div>
-
+  <h2>Before You Go</h2>
+  <div class="prep">
+    <div>
+      <h3>ID and dress code</h3>
+      <p>Everyone needs a valid ID. Most clubs turn away athletic wear, torn clothing and flip-flops.</p>
     </div>
+    <div>
+      <h3>Budget</h3>
+      <p>Plan on $10 to $15 a drink, $5 to $10 covers, and $50 to $100 per person for the night. The <a href="charleston/charleston-bachelorette-party-cost.html">full weekend cost breakdown</a> has the rest.</p>
+    </div>
+    <div>
+      <h3>Best nights</h3>
+      <p>Friday and Saturday have the longest hours and the biggest crowds. Thursday is college night at some bars.</p>
+    </div>
+    <div>
+      <h3>Stay together</h3>
+      <p>Name one person as the herder, keep a group chat, carry a phone charger, eat a real dinner first, and watch your drinks.</p>
+    </div>
+  </div>
 
-    <!-- Footer Section -->
-    <footer class="bg-pink-900 text-white text-center py-8 mt-12">
-        <div class="container mx-auto px-4">
-            <p>&copy; 2026 Bachelorette Partay. All Rights Reserved.</p>
-            <p class="mt-2 text-sm italic">Designed with love for the bride-to-be.</p>
-        </div>
-    </footer>
+  <h2>An After-Party at the Rental</h2>
+  <div class="after">
+    <p>
+      <a href="https://michaelatyourplace.com" target="_blank" rel="noopener">Michael At Your Place</a> is an
+      independent male entertainer you book directly, with no agency markup. Shows run $200 for up to 90 minutes,
+      can go from tame to wild depending on your group, and come to rentals and hotel suites in Charleston,
+      <a href="bach/mount-pleasant-sc-bachelorette-midday.html">Mount Pleasant</a>,
+      <a href="bach/folly-beach-bachelorette-midday.html">Folly Beach</a> and
+      <a href="bach/iop-bachelorette-midday.html">Isle of Palms</a>. Pay on arrival by cash, Venmo or Cash App.
+    </p>
+    <p>
+      Schedule the show before the crawl, around 7 or 8 PM, or on a different night. Getting everyone back to
+      the rental at midnight rarely works. Book two to three weeks ahead for April to October weekends,
+      or call or text <a href="tel:+18433609438">843-360-9438</a>.
+    </p>
+    <a class="btn-show mt-2" href="male-entertainer/index.html">See show details and booking</a>
+  </div>
 
-    <!-- Bootstrap JS for modal functionality -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <h2>Keep Planning the Weekend</h2>
+  <p>The full day, from the harbor to King Street, is on the <a href="index.html">Charleston bachelorette party guide</a>.</p>
+  <ul class="links-list mt-3">
+    <li><a href="charleston/charleston-bachelorette-itinerary.html">Weekend itinerary</a></li>
+    <li><a href="king-street-bachelorette.html">King Street bachelorette guide</a></li>
+    <li><a href="charleston/bachelorette-dinner-charleston-sc.html">Group dinner spots</a></li>
+    <li><a href="charleston/charleston-bachelorette-party-themes.html">Party themes</a></li>
+    <li><a href="charleston/where-to-stay.html">Where to stay</a></li>
+    <li><a href="charleston/large-bachelorette-party-charleston.html">Planning for large groups</a></li>
+    <li><a href="charleston/free-parking-downtown-charleston.html">Free parking downtown</a></li>
+    <li><a href="male-entertainer/index.html">Private show at your rental</a></li>
+  </ul>
+
+</div>
+</main>
+
+<footer>
+  <div class="measure">
+    <div class="brand mb-2">Bachelorette Partay</div>
+    <p class="mb-3">An independent local guide to planning a bachelorette party in Charleston, SC. No partner deals on this route.</p>
+    <p class="mb-3">
+      <a href="index.html">Home</a>
+      <a href="male-entertainer/index.html">Private show</a>
+      <a href="about.html">About</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+    </p>
+    <small>&copy; <span id="year"></span> BachelorettePartay.com. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
